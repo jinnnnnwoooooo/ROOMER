@@ -1,0 +1,36 @@
+body {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fafafa;
+  color: #222;
+}
+
+.navbar {
+  position: fixed;
+  width: 100%;
+  background: #fff;
+  padding: 20px 10%;
+  display: flex;
+  justify-content: space-between;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.hero {
+  height: 90vh;
+  background: url('https://roomer-fa91d1.webflow.io/69143303a7983d3184b8d538_Modern%20White%20Building%20(1).jpeg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 3rem;
+}
